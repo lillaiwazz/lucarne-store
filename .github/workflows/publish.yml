@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: 24
       - name: Check every item and write dist/
-        run: npx --yes lucarne2d@latest store
+        run: npx --yes github:ZacharieMenetrier/lucarne#asset-store store
       - name: Deploy to Cloudflare
         if: github.event_name != 'pull_request'
         run: npx --yes wrangler@4 deploy
