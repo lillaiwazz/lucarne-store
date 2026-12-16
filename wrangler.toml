@@ -1,6 +1,7 @@
 # The store online: dist/, as `lucarne store` writes it, served as static files by Cloudflare
 # (free and unlimited on every plan), and worker/, the engine's program that takes what the
-# editor submits (server/storeworker.mjs in the engine). Only /submit runs it.
+# editor submits and gives Lucarne's releases as the Community page's news (server/storeworker.mjs
+# in the engine). Only /submit and /news run it.
 name = "lucarne-store"
 main = "worker/storeworker.mjs"
 compatibility_date = "2026-12-01"
@@ -12,7 +13,7 @@ preview_urls = false
 [assets]
 directory = "dist"
 binding = "ASSETS"
-run_worker_first = ["/submit"]
+run_worker_first = ["/submit", "/news"]
 
 # One submission a minute per address.
 [[ratelimits]]
