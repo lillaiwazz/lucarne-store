@@ -1,6 +1,8 @@
-# The store online: dist/, as `lucarne store` writes it, served as static files by Cloudflare.
-# There is no Worker script: requests for static files are free and unlimited on every plan.
+# The store online: dist/, as `lucarne store` writes it, served as static files by Cloudflare
+# (free and unlimited on every plan), and worker/, the engine's program that takes what the
+# editor submits (server/storeworker.mjs in the engine). Only /submit runs it.
 name = "lucarne-store"
+main = "worker/storeworker.mjs"
 compatibility_date = "2026-12-01"
 # One address, https://lucarne-store.<account>.workers.dev: the engine carries it.
 workers_dev = true
@@ -9,3 +11,17 @@ preview_urls = false
 
 [assets]
 directory = "dist"
+binding = "ASSETS"
+run_worker_first = ["/submit"]
+
+# One submission a minute per address.
+[[ratelimits]]
+name = "RATE"
+namespace_id = "4651"
+
+  [ratelimits.simple]
+  limit = 1
+  period = 60
+
+# Its secret, GITHUB_TOKEN, is set once with `npx wrangler secret put GITHUB_TOKEN`: a
+# fine-grained token for this repo only, that may write its contents and its issues.
