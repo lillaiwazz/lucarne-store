@@ -1,0 +1,11 @@
+# The store online: dist/, as `lucarne store` writes it, served as static files by Cloudflare.
+# There is no Worker script: requests for static files are free and unlimited on every plan.
+name = "lucarne-store"
+compatibility_date = "2026-12-01"
+# One address, https://lucarne-store.<account>.workers.dev: the engine carries it.
+workers_dev = true
+# No address per uploaded version: the editor reads the store at the one above only.
+preview_urls = false
+
+[assets]
+directory = "dist"
