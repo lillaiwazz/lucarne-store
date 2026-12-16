@@ -1,0 +1,39 @@
+# Checks every item on each pull request, and puts the store online on each push to main.
+# `lucarne store` is the check (the engine's, from npm): an item that does not pass fails the
+# pull request, and stops the store from being deployed.
+#
+# Deploying needs two secrets of the repository: CLOUDFLARE_API_TOKEN (a token allowed to
+# edit Workers, on this account only) and CLOUDFLARE_ACCOUNT_ID. A pull request never sees them.
+
+name: Publish
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deployment at a time: the last one started wins.
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'publish' }}
+  cancel-in-progress: false
+
+jobs:
+  store:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check every item and write dist/
+        run: npx --yes lucarne2d@latest store
+      - name: Deploy to Cloudflare
+        if: github.event_name != 'pull_request'
+        run: npx --yes wrangler@4 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
