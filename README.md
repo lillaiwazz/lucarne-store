@@ -17,7 +17,9 @@ items/slime/
 ## Adding an item
 
 Open a pull request that adds its folder. The check on it runs `lucarne store`, which says what
-is wrong with any item. Merging it puts the item online, within a minute or two. An item stays
+is wrong with any item. Its maintainers, lillaiwazz and ZacharieMenetrier, review it: `main`
+takes a pull request only once one of them approves it. Merging it puts the item online, within a
+minute or two. An item stays
 as it was added: to change one, open another pull request.
 
 What an item may hold, and why, is the engine's `decisions/store.md`. Scripts (`actors/`,
