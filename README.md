@@ -8,7 +8,8 @@ Each item is a folder of `items/`, laid out as a game folder is, with an `item.j
 
 ```
 items/slime/
-  item.json        { "title": "Slime", "author": "Ana", "license": "CC0-1.0" }   or "CC-BY-4.0"
+  item.json        { "title": "Slime", "author": "Ana", "description": "A slime that hops toward the player.",
+                     "license": "CC0-1.0" }   or "CC-BY-4.0"
   sprites/slime.png, sprites/slime.json
   sounds/slime-hop.json
   game.json        its tags, its layers and its tile size, when it uses some
