@@ -1,0 +1,6 @@
+{
+  "title": "Knockback",
+  "author": "Sebastian Nolemo",
+  "description": "A script that pushes an actor away from a hit, fast at first and slowing down, stopped by walls.",
+  "license": "CC0-1.0"
+}
