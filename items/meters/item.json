@@ -1,0 +1,6 @@
+{
+  "title": "Meters",
+  "author": "Sebastian Nolemo",
+  "description": "Draw a row of hearts (full, half, empty) or a bar from a value and its maximum, in ui().",
+  "license": "CC0-1.0"
+}
