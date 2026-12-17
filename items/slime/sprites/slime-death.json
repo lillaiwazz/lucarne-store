@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "frames": [
+    {
+      "duration": 90
+    },
+    {
+      "duration": 90
+    },
+    {
+      "duration": 110
+    },
+    {
+      "duration": 140
+    },
+    {
+      "duration": 600
+    }
+  ],
+  "origin": {
+    "x": 8,
+    "y": 15
+  }
+}
