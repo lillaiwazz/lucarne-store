@@ -1,0 +1,25 @@
+{
+  "tileSize": 16,
+  "tags": [
+    "solid",
+    "lava"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "layers": [
+    "lava",
+    "floor",
+    "carpet",
+    "walls",
+    "main"
+  ],
+  "defaultLayer": "main"
+}
