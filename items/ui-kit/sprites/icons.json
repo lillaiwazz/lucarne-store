@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "frameWidth": 8,
+  "frameHeight": 8,
+  "frames": [
+    {
+      "duration": 100
+    },
+    {
+      "duration": 100
+    },
+    {
+      "duration": 100
+    },
+    {
+      "duration": 100
+    },
+    {
+      "duration": 100
+    }
+  ]
+}

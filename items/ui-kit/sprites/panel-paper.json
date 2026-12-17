@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "frameWidth": 13,
+  "frameHeight": 13,
+  "frames": [
+    {
+      "duration": 100
+    }
+  ]
+}
