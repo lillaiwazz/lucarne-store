@@ -1,0 +1,6 @@
+{
+  "title": "Math and dice",
+  "author": "Sebastian Nolemo",
+  "description": "clamp, approach, dist and other small math, with chance, pick and shuffle on the seeded random.",
+  "license": "CC0-1.0"
+}
