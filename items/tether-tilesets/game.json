@@ -1,0 +1,9 @@
+{
+  "columns": 20,
+  "rows": 11,
+  "tileSize": 16,
+  "tags": ["solid", ""],
+  "collide": [[0, 0]],
+  "layers": ["main"],
+  "defaultLayer": "main"
+}
