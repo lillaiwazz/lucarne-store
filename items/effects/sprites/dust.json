@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "frameWidth": 24,
+  "frameHeight": 12,
+  "frames": [
+    {
+      "duration": 70
+    },
+    {
+      "duration": 70
+    },
+    {
+      "duration": 70
+    },
+    {
+      "duration": 70
+    },
+    {
+      "duration": 70
+    }
+  ],
+  "origin": {
+    "x": 12,
+    "y": 11
+  }
+}
