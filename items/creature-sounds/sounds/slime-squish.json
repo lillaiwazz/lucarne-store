@@ -1,0 +1,7 @@
+{
+  "texture": "slime",
+  "glide": true,
+  "ring": "ringing",
+  "pitch": [10, 8, 6],
+  "volume": [23, 20, 12]
+}

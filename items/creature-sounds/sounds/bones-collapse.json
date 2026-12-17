@@ -1,0 +1,7 @@
+{
+  "texture": "wood",
+  "echo": "a-little",
+  "ring": "dry",
+  "pitch": [15, 12, null, 14, 10, null, 13, null, 9, null, 11, null, null, 8],
+  "volume": [23, 21, 23, 20, 19, 23, 17, 23, 15, 23, 13, 23, 23, 10]
+}

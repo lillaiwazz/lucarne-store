@@ -1,0 +1,6 @@
+{
+  "texture": "wind",
+  "speed": "blink",
+  "pitch": [9, 11, 9, null, null, null, 9, 11, 9],
+  "volume": [12, 23, 8, 23, 23, 23, 12, 21, 7]
+}
