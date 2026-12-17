@@ -1,0 +1,7 @@
+{
+  "texture": "rustle",
+  "speed": "blink",
+  "level": 20,
+  "pitch": [11, 11, 11, null, null, null, null, 12, 12, 12],
+  "volume": [23, 18, 8, 23, 23, 23, 23, 21, 16, 7]
+}

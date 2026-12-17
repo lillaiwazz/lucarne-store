@@ -1,0 +1,8 @@
+{
+  "texture": "noise",
+  "speed": "blink",
+  "grit": "warm",
+  "level": 19,
+  "pitch": [9, 6, null, 11, 7],
+  "volume": [23, 14, 23, 15, 6]
+}
