@@ -1,0 +1,9 @@
+{
+  "texture": "voice",
+  "speed": "mid",
+  "grit": "warm",
+  "glide": true,
+  "echo": "a-little",
+  "pitch": [10, 11, 11, 10, 9, 8, 6, 4],
+  "volume": [20, 23, 23, 21, 18, 14, 9, 4]
+}
