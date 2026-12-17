@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "frameWidth": 24,
+  "frameHeight": 24,
+  "frames": [
+    {
+      "duration": 120,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 17,
+          "width": 8,
+          "height": 6
+        },
+        {
+          "tag": 1,
+          "x": 7,
+          "y": 1,
+          "width": 10,
+          "height": 21
+        }
+      ]
+    },
+    {
+      "duration": 160,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 17,
+          "width": 8,
+          "height": 6
+        },
+        {
+          "tag": 1,
+          "x": 7,
+          "y": 1,
+          "width": 10,
+          "height": 21
+        }
+      ]
+    },
+    {
+      "duration": 260,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 17,
+          "width": 8,
+          "height": 6
+        },
+        {
+          "tag": 1,
+          "x": 7,
+          "y": 1,
+          "width": 10,
+          "height": 21
+        }
+      ]
+    },
+    {
+      "duration": 80,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 17,
+          "width": 8,
+          "height": 6
+        },
+        {
+          "tag": 1,
+          "x": 7,
+          "y": 1,
+          "width": 10,
+          "height": 21
+        }
+      ],
+      "points": [
+        {
+          "name": "shot",
+          "x": 21,
+          "y": 13
+        }
+      ]
+    },
+    {
+      "duration": 160,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 17,
+          "width": 8,
+          "height": 6
+        },
+        {
+          "tag": 1,
+          "x": 7,
+          "y": 1,
+          "width": 10,
+          "height": 21
+        }
+      ]
+    },
+    {
+      "duration": 140,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 17,
+          "width": 8,
+          "height": 6
+        },
+        {
+          "tag": 1,
+          "x": 7,
+          "y": 1,
+          "width": 10,
+          "height": 21
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "x": 12,
+    "y": 22
+  }
+}
