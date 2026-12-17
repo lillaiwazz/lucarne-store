@@ -1,0 +1,12 @@
+{
+  "tags": [
+    "solid",
+    "pickup"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ]
+  ]
+}
