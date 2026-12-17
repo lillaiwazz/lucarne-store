@@ -1,0 +1,6 @@
+{
+  "title": "Easing and tweens",
+  "author": "Sebastian Nolemo",
+  "description": "Easing curves, lerp, and scripts that tween any value or glide an actor to a spot over a few updates.",
+  "license": "CC0-1.0"
+}
