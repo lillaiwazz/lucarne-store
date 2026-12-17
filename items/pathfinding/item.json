@@ -1,0 +1,6 @@
+{
+  "title": "Pathfinding",
+  "author": "Sebastian Nolemo",
+  "description": "A* on the tile grid, with what is open up to the game, and a script that walks an actor along the path.",
+  "license": "CC0-1.0"
+}
