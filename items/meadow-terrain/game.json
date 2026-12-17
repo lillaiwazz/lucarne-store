@@ -1,0 +1,25 @@
+{
+  "tileSize": 16,
+  "tags": [
+    "solid",
+    "water"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "layers": [
+    "ground",
+    "water",
+    "grass",
+    "path",
+    "main"
+  ],
+  "defaultLayer": "main"
+}

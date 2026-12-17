@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "format": "dual",
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "grass"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "grass"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "grass"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "grass"
+    },
+    {
+      "column": 0,
+      "row": 1,
+      "layer": "grass"
+    },
+    {
+      "column": 1,
+      "row": 1,
+      "layer": "grass"
+    },
+    {
+      "column": 2,
+      "row": 1,
+      "layer": "grass"
+    },
+    {
+      "column": 3,
+      "row": 1,
+      "layer": "grass"
+    },
+    {
+      "column": 0,
+      "row": 2,
+      "layer": "grass"
+    },
+    {
+      "column": 1,
+      "row": 2,
+      "layer": "grass"
+    },
+    {
+      "column": 2,
+      "row": 2,
+      "layer": "grass"
+    },
+    {
+      "column": 3,
+      "row": 2,
+      "layer": "grass"
+    },
+    {
+      "column": 0,
+      "row": 3,
+      "layer": "grass"
+    },
+    {
+      "column": 1,
+      "row": 3,
+      "layer": "grass"
+    },
+    {
+      "column": 2,
+      "row": 3,
+      "layer": "grass"
+    },
+    {
+      "column": 3,
+      "row": 3,
+      "layer": "grass"
+    }
+  ]
+}
