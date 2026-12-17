@@ -1,0 +1,7 @@
+{
+  "texture": "voice",
+  "speed": "blink",
+  "level": 18,
+  "pitch": [13, 13],
+  "volume": [23, 12]
+}
