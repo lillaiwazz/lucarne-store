@@ -1,0 +1,8 @@
+{
+  "texture": "glass",
+  "speed": "blink",
+  "echo": "some",
+  "ring": "dry",
+  "pitch": [20, null, 23],
+  "volume": [18]
+}

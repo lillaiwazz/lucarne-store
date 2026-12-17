@@ -1,0 +1,7 @@
+{
+  "texture": "creak",
+  "speed": "mid",
+  "glide": true,
+  "pitch": [7, 8, 9, 10, 10],
+  "volume": [14, 20, 23, 18, 9]
+}
