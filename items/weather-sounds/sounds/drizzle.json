@@ -1,0 +1,5 @@
+{
+  "texture": "water",
+  "pitch": [18, null, null, 21, null, 16, null, null, null, 20, null, 17, null, null, 22, null, 19, null, null, 15],
+  "volume": [14, 23, 23, 12, 23, 13, 23, 23, 23, 11, 23, 14, 23, 23, 10, 23, 13, 23, 23, 12]
+}
