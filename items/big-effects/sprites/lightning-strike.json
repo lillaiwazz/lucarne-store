@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "frameWidth": 32,
+  "frameHeight": 96,
+  "frames": [
+    {
+      "duration": 50,
+      "boxes": []
+    },
+    {
+      "duration": 60,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 80,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "duration": 40,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 80,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "duration": 60,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 8,
+          "y": 80,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "duration": 70,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    }
+  ],
+  "origin": {
+    "x": 16,
+    "y": 92
+  }
+}
