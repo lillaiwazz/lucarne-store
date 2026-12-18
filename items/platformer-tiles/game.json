@@ -1,0 +1,23 @@
+{
+  "tileSize": 16,
+  "tags": [
+    "solid",
+    "platform",
+    "ladder",
+    "spikes",
+    "spring",
+    "coin"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ]
+  ],
+  "layers": [
+    "back",
+    "ground",
+    "main"
+  ],
+  "defaultLayer": "main"
+}
