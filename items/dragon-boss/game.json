@@ -1,0 +1,13 @@
+{
+  "tags": [
+    "solid",
+    "hurt",
+    "fire"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ]
+  ]
+}
