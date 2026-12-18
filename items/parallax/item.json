@@ -1,0 +1,6 @@
+{
+  "title": "Parallax layers",
+  "author": "Sebastian Nolemo",
+  "description": "A function for the game's draw() that repeats a background sideways and moves each layer slower than the world.",
+  "license": "CC0-1.0"
+}
