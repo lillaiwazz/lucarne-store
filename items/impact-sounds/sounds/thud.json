@@ -1,0 +1,8 @@
+{
+  "texture": "wood",
+  "speed": "blink",
+  "grit": "warm",
+  "ring": "dry",
+  "pitch": [7, null, 4],
+  "volume": [23, 23, 20]
+}

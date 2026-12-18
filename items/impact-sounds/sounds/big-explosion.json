@@ -1,0 +1,8 @@
+{
+  "texture": "fire",
+  "speed": "slow",
+  "grit": "crunchy",
+  "echo": "lots",
+  "pitch": [9, 4, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+  "volume": [23, 23, 23, 23, 22, 21, 19, 17, 14, 11, 8, 5]
+}

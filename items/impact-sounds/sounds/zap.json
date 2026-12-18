@@ -1,0 +1,8 @@
+{
+  "texture": "retro",
+  "speed": "blink",
+  "grit": "crunchy",
+  "glide": true,
+  "pitch": [23, 20, 16, 12, 9, 6],
+  "volume": [23, 23, 21, 18, 13, 7]
+}
