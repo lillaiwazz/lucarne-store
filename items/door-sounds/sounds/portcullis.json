@@ -1,0 +1,8 @@
+{
+  "texture": "metal",
+  "speed": "blink",
+  "grit": "warm",
+  "ring": "very-dry",
+  "pitch": [14, 13, 14, 13, 14, 13, 14, 13, null, null, 3],
+  "volume": [16, 15, 16, 15, 16, 15, 16, 15]
+}
