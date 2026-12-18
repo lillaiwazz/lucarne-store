@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "frameWidth": 18,
+  "frameHeight": 14,
+  "frames": [
+    {
+      "duration": 500,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 2,
+          "y": 9,
+          "width": 14,
+          "height": 5
+        }
+      ]
+    },
+    {
+      "duration": 500,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 2,
+          "y": 9,
+          "width": 14,
+          "height": 5
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "x": 9,
+    "y": 13
+  }
+}
