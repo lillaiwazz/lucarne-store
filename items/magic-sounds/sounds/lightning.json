@@ -1,0 +1,8 @@
+{
+  "texture": "noise",
+  "speed": "blink",
+  "grit": "crunchy",
+  "echo": "some",
+  "pitch": [20, 14, 8, 22, 12, 5, 3],
+  "volume": [23, 23, 20, 22, 18, 12, 6]
+}

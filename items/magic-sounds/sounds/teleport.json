@@ -1,0 +1,7 @@
+{
+  "texture": "sparkle",
+  "glide": true,
+  "echo": "some",
+  "pitch": [20, 17, 14, 11, 14, 17, 20, 23],
+  "volume": [18, 21, 23, 20, 16, 18, 20, 14]
+}

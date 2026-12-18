@@ -1,0 +1,6 @@
+{
+  "texture": "soft",
+  "glide": true,
+  "pitch": [18, 16, 14, 12, 11],
+  "volume": [23, 22, 18, 12, 5]
+}
