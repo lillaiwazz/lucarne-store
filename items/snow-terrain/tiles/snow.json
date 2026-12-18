@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "ground"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "ground"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "ground"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "ground"
+    }
+  ]
+}
