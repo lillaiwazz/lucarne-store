@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "format": "dual",
+  "frames": [
+    {
+      "duration": 220
+    },
+    {
+      "duration": 220
+    },
+    {
+      "duration": 220
+    },
+    {
+      "duration": 220
+    }
+  ],
+  "boxes": [
+    {
+      "column": 2,
+      "row": 1,
+      "tag": 1,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "water"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "water"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "water"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "water"
+    },
+    {
+      "column": 0,
+      "row": 1,
+      "layer": "water"
+    },
+    {
+      "column": 1,
+      "row": 1,
+      "layer": "water"
+    },
+    {
+      "column": 2,
+      "row": 1,
+      "layer": "water"
+    },
+    {
+      "column": 3,
+      "row": 1,
+      "layer": "water"
+    },
+    {
+      "column": 0,
+      "row": 2,
+      "layer": "water"
+    },
+    {
+      "column": 1,
+      "row": 2,
+      "layer": "water"
+    },
+    {
+      "column": 2,
+      "row": 2,
+      "layer": "water"
+    },
+    {
+      "column": 3,
+      "row": 2,
+      "layer": "water"
+    },
+    {
+      "column": 0,
+      "row": 3,
+      "layer": "water"
+    },
+    {
+      "column": 1,
+      "row": 3,
+      "layer": "water"
+    },
+    {
+      "column": 2,
+      "row": 3,
+      "layer": "water"
+    },
+    {
+      "column": 3,
+      "row": 3,
+      "layer": "water"
+    }
+  ]
+}
