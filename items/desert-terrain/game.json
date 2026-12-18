@@ -1,0 +1,18 @@
+{
+  "tileSize": 16,
+  "tags": [
+    "solid"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ]
+  ],
+  "layers": [
+    "ground",
+    "main",
+    "above"
+  ],
+  "defaultLayer": "main"
+}
