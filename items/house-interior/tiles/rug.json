@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "format": "dual",
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "rug"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "rug"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "rug"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "rug"
+    },
+    {
+      "column": 0,
+      "row": 1,
+      "layer": "rug"
+    },
+    {
+      "column": 1,
+      "row": 1,
+      "layer": "rug"
+    },
+    {
+      "column": 2,
+      "row": 1,
+      "layer": "rug"
+    },
+    {
+      "column": 3,
+      "row": 1,
+      "layer": "rug"
+    },
+    {
+      "column": 0,
+      "row": 2,
+      "layer": "rug"
+    },
+    {
+      "column": 1,
+      "row": 2,
+      "layer": "rug"
+    },
+    {
+      "column": 2,
+      "row": 2,
+      "layer": "rug"
+    },
+    {
+      "column": 3,
+      "row": 2,
+      "layer": "rug"
+    },
+    {
+      "column": 0,
+      "row": 3,
+      "layer": "rug"
+    },
+    {
+      "column": 1,
+      "row": 3,
+      "layer": "rug"
+    },
+    {
+      "column": 2,
+      "row": 3,
+      "layer": "rug"
+    },
+    {
+      "column": 3,
+      "row": 3,
+      "layer": "rug"
+    }
+  ]
+}
