@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "frameWidth": 160,
+  "frameHeight": 160,
+  "frames": [
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 72,
+          "y": 72,
+          "width": 16,
+          "height": 16
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 62,
+          "y": 62,
+          "width": 36,
+          "height": 36
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 53,
+          "y": 53,
+          "width": 54,
+          "height": 54
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 45,
+          "y": 45,
+          "width": 70,
+          "height": 70
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 38,
+          "y": 38,
+          "width": 84,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 33,
+          "y": 33,
+          "width": 94,
+          "height": 94
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 29,
+          "y": 29,
+          "width": 102,
+          "height": 102
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 25,
+          "y": 25,
+          "width": 110,
+          "height": 110
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 24,
+          "y": 24,
+          "width": 112,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "duration": 50,
+      "boxes": [
+        {
+          "tag": 1,
+          "x": 23,
+          "y": 23,
+          "width": 114,
+          "height": 114
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "x": 80,
+    "y": 80
+  }
+}

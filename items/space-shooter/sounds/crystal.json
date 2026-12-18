@@ -1,0 +1,7 @@
+{
+  "texture": "sparkle",
+  "speed": "blink",
+  "echo": "a-little",
+  "pitch": [17, 21],
+  "volume": [18, 20]
+}

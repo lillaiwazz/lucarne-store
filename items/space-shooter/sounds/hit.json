@@ -1,0 +1,7 @@
+{
+  "texture": "click",
+  "speed": "blink",
+  "grit": "crunchy",
+  "pitch": [14, 8],
+  "volume": [22, 14]
+}
