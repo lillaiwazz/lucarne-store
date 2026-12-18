@@ -1,0 +1,9 @@
+{
+  "texture": "soft",
+  "speed": "blink",
+  "grit": "warm",
+  "glide": true,
+  "echo": "a-little",
+  "pitch": [22, 19, 16, 13, 11],
+  "volume": [23, 22, 17, 10, 4]
+}

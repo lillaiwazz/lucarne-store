@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "frames": [
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 0,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "tag": 1,
+          "x": 4,
+          "y": 4,
+          "width": 8,
+          "height": 8
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "x": 8,
+    "y": 8
+  }
+}
