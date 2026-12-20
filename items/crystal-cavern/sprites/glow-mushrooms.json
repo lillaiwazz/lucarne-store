@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "frameWidth": 64,
+  "frameHeight": 60,
+  "frames": [
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    },
+    {
+      "duration": 100,
+      "boxes": []
+    }
+  ],
+  "origin": {
+    "x": 32,
+    "y": 58
+  }
+}
