@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "format": "dual",
+  "boxes": [
+    {
+      "column": 2,
+      "row": 1,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 0,
+      "row": 1,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 1,
+      "row": 1,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 2,
+      "row": 1,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 3,
+      "row": 1,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 0,
+      "row": 2,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 1,
+      "row": 2,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 2,
+      "row": 2,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 3,
+      "row": 2,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 0,
+      "row": 3,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 1,
+      "row": 3,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 2,
+      "row": 3,
+      "layer": "barrow-low"
+    },
+    {
+      "column": 3,
+      "row": 3,
+      "layer": "barrow-low"
+    }
+  ]
+}

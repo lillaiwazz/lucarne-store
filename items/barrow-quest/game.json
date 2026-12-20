@@ -1,0 +1,39 @@
+{
+  "tileSize": 16,
+  "tags": [
+    "solid",
+    "water",
+    "hurt",
+    "strike",
+    "harm",
+    "pickup",
+    "walker",
+    "flyer"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "layers": [
+    "barrow-floor",
+    "barrow-ground",
+    "barrow-low",
+    "main",
+    "barrow-high"
+  ],
+  "defaultLayer": "main"
+}

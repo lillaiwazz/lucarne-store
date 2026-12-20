@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "frameWidth": 88,
+  "frameHeight": 80,
+  "frames": [
+    {
+      "duration": 100,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 36,
+          "y": 60,
+          "width": 16,
+          "height": 10
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "x": 44,
+    "y": 68
+  }
+}

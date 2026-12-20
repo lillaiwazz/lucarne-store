@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "frameWidth": 26,
+  "frameHeight": 26,
+  "frames": [
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 90,
+      "boxes": [
+        {
+          "tag": 5,
+          "x": 3,
+          "y": 6,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "x": 13,
+    "y": 22
+  }
+}

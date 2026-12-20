@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "frameWidth": 60,
+  "frameHeight": 56,
+  "frames": [
+    {
+      "duration": 140,
+      "boxes": [
+        {
+          "tag": 6,
+          "x": 24,
+          "y": 36,
+          "width": 12,
+          "height": 6
+        },
+        {
+          "tag": 2,
+          "x": 24,
+          "y": 22,
+          "width": 12,
+          "height": 19
+        }
+      ]
+    },
+    {
+      "duration": 160,
+      "boxes": [
+        {
+          "tag": 6,
+          "x": 24,
+          "y": 36,
+          "width": 12,
+          "height": 6
+        },
+        {
+          "tag": 2,
+          "x": 24,
+          "y": 22,
+          "width": 12,
+          "height": 19
+        }
+      ]
+    },
+    {
+      "duration": 160,
+      "boxes": [
+        {
+          "tag": 6,
+          "x": 24,
+          "y": 36,
+          "width": 12,
+          "height": 6
+        },
+        {
+          "tag": 2,
+          "x": 24,
+          "y": 22,
+          "width": 12,
+          "height": 19
+        }
+      ]
+    },
+    {
+      "duration": 60,
+      "boxes": [
+        {
+          "tag": 6,
+          "x": 24,
+          "y": 36,
+          "width": 12,
+          "height": 6
+        },
+        {
+          "tag": 2,
+          "x": 24,
+          "y": 22,
+          "width": 12,
+          "height": 19
+        },
+        {
+          "tag": 4,
+          "x": 16,
+          "y": 9,
+          "width": 28,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 80,
+      "boxes": [
+        {
+          "tag": 6,
+          "x": 24,
+          "y": 36,
+          "width": 12,
+          "height": 6
+        },
+        {
+          "tag": 2,
+          "x": 24,
+          "y": 22,
+          "width": 12,
+          "height": 19
+        },
+        {
+          "tag": 4,
+          "x": 16,
+          "y": 9,
+          "width": 28,
+          "height": 20
+        }
+      ]
+    },
+    {
+      "duration": 220,
+      "boxes": [
+        {
+          "tag": 6,
+          "x": 24,
+          "y": 36,
+          "width": 12,
+          "height": 6
+        },
+        {
+          "tag": 2,
+          "x": 24,
+          "y": 22,
+          "width": 12,
+          "height": 19
+        }
+      ]
+    }
+  ],
+  "origin": {
+    "x": 30,
+    "y": 42
+  }
+}
