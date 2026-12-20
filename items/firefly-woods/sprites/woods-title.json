@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "frameWidth": 200,
+  "frameHeight": 84,
+  "frames": [
+    {
+      "duration": 100,
+      "boxes": []
+    }
+  ],
+  "origin": {
+    "x": 100,
+    "y": 42
+  }
+}

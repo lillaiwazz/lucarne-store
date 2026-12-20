@@ -1,0 +1,7 @@
+{
+  "texture": "glass",
+  "echo": "a-little",
+  "pitch": [16, null, 20],
+  "volume": [18, 23, 23],
+  "level": 18
+}

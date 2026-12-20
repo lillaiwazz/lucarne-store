@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "boxes": [],
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "woods-back"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "woods-back"
+    },
+    {
+      "column": 0,
+      "row": 1,
+      "layer": "woods-back"
+    },
+    {
+      "column": 1,
+      "row": 1,
+      "layer": "woods-back"
+    },
+    {
+      "column": 2,
+      "row": 1,
+      "layer": "main"
+    },
+    {
+      "column": 3,
+      "row": 1,
+      "layer": "main"
+    },
+    {
+      "column": 4,
+      "row": 1,
+      "layer": "main"
+    },
+    {
+      "column": 5,
+      "row": 1,
+      "layer": "main"
+    },
+    {
+      "column": 6,
+      "row": 1,
+      "layer": "main"
+    },
+    {
+      "column": 7,
+      "row": 1,
+      "layer": "main"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "woods-front"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "woods-front"
+    },
+    {
+      "column": 4,
+      "row": 0,
+      "layer": "woods-front"
+    },
+    {
+      "column": 5,
+      "row": 0,
+      "layer": "woods-front"
+    },
+    {
+      "column": 6,
+      "row": 0,
+      "layer": "woods-front"
+    },
+    {
+      "column": 7,
+      "row": 0,
+      "layer": "woods-front"
+    }
+  ]
+}

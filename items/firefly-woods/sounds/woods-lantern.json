@@ -1,0 +1,8 @@
+{
+  "texture": "fire",
+  "speed": "mid",
+  "glide": true,
+  "echo": "some",
+  "pitch": [6, 12, 16, 14, 12, 10, 9],
+  "volume": [16, 23, 22, 18, 14, 10, 5]
+}

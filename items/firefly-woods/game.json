@@ -1,0 +1,39 @@
+{
+  "tileSize": 16,
+  "tags": [
+    "solid",
+    "platform",
+    "hurt",
+    "strike",
+    "harm",
+    "pickup",
+    "walker",
+    "jumper"
+  ],
+  "collide": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "layers": [
+    "woods-sky",
+    "woods-back",
+    "woods-ground",
+    "main",
+    "woods-front"
+  ],
+  "defaultLayer": "main"
+}

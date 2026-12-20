@@ -1,0 +1,7 @@
+{
+  "texture": "pluck",
+  "speed": "mid",
+  "echo": "some",
+  "pitch": [12, 15, 17, 22],
+  "volume": [20, 21, 22, 23]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "x": 160, "y": 0, "width": 22, "height": 13,
+  "tilesets": ["woods-plants", "woods-branch", "woods-ground"],
+  "cells": [
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, null, [1], [1], [1], [1], null, null, null, null, null, null, null, null, [1], [1], [1], [1], null, null, [2],
+    [2], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [2],
+    [2], null, [0, 4, 0], [0, 3, 0], [0, 3, 0], null, [0, 3, 0], null, [0, 2, 0], null, [0, 3, 0], null, null, [0, 4, 0], null, [0, 2, 0], null, [0, 5, 0], null, [0, 2, 0], [0, 3, 0], [2],
+    [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2],
+    [2], [[2], [0, 2, 1]], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [[2], [0, 5, 1]], [2], [[2], [0, 2, 1]], [2], [2], [2], [[2], [0, 4, 1]], [2], [2], [2]
+  ],
+  "actors": [
+    {"actor": "woods-backdrop", "id": "tnh8b0lw", "x": 8, "y": 175},
+    {"actor": "owl-king", "id": "t5lz2oas", "x": 200, "y": 175}
+  ],
+  "sprites": [
+    {"sprite": "woods-fir", "x": 40, "y": 175},
+    {"sprite": "woods-oak", "x": 296, "y": 175},
+    {"sprite": "woods-fern", "x": 136, "y": 175},
+    {"sprite": "woods-fern", "x": 232, "y": 175, "turn": 4},
+    {"sprite": "woods-toadstools", "x": 264, "y": 175},
+    {"sprite": "woods-bush", "x": 104, "y": 175}
+  ]
+}

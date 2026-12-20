@@ -1,0 +1,8 @@
+{
+  "texture": "noise",
+  "grit": "warm",
+  "glide": true,
+  "echo": "some",
+  "pitch": [8, 4, 2, 1, 0],
+  "volume": [23, 23, 18, 12, 6]
+}

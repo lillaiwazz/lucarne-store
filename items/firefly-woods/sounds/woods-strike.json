@@ -1,0 +1,7 @@
+{
+  "texture": "wind",
+  "speed": "fast",
+  "glide": true,
+  "pitch": [9, 13, 17, 19, 17, 13, 9],
+  "volume": [12, 20, 23, 23, 20, 13, 6]
+}

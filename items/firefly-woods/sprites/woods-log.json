@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "frameWidth": 64,
+  "frameHeight": 28,
+  "frames": [
+    {
+      "duration": 100,
+      "boxes": []
+    }
+  ],
+  "origin": {
+    "x": 32,
+    "y": 25
+  },
+  "layer": "woods-back",
+  "place": true
+}
