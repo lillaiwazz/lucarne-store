@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "boxes": [
+    {
+      "column": 0,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "crypt-walls"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "crypt-walls"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "crypt-walls"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "crypt-walls"
+    }
+  ]
+}

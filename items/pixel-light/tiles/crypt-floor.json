@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "boxes": [],
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "crypt-floor"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "crypt-floor"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "crypt-floor"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "crypt-floor"
+    },
+    {
+      "column": 4,
+      "row": 0,
+      "layer": "crypt-floor"
+    },
+    {
+      "column": 5,
+      "row": 0,
+      "layer": "crypt-floor"
+    },
+    {
+      "column": 6,
+      "row": 0,
+      "layer": "crypt-floor"
+    },
+    {
+      "column": 7,
+      "row": 0,
+      "layer": "crypt-floor"
+    }
+  ]
+}
