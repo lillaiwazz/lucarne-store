@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "frameWidth": 12,
+  "frameHeight": 18,
+  "frames": [
+    {
+      "duration": 400,
+      "boxes": []
+    },
+    {
+      "duration": 400,
+      "boxes": []
+    },
+    {
+      "duration": 400,
+      "boxes": []
+    },
+    {
+      "duration": 400,
+      "boxes": []
+    }
+  ],
+  "origin": {
+    "x": 6,
+    "y": 15
+  }
+}

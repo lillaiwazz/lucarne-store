@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "boxes": [
+    {
+      "column": 0,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 4,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 5,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 6,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 7,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 8,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "column": 9,
+      "row": 0,
+      "tag": 0,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "layers": [
+    {
+      "column": 0,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 1,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 2,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 3,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 4,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 5,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 6,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 7,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 8,
+      "row": 0,
+      "layer": "harbor-walls"
+    },
+    {
+      "column": 9,
+      "row": 0,
+      "layer": "harbor-walls"
+    }
+  ]
+}
